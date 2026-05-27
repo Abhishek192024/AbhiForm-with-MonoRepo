@@ -1,0 +1,51 @@
+
+> trpc-monorepo@ dev C:\Users\chaur\Desktop\Forms\Forms
+> dotenv -- turbo dev
+
+ΓÇó turbo 2.7.2
+ΓÇó Packages in scope: @repo/api, @repo/auth, @repo/database, @repo/eslint-config, @repo/logger, @repo/services, @repo/trpc, @repo/typescript-config, @repo/ui, @repo/validators, web
+ΓÇó Running dev in 11 packages
+ΓÇó Remote caching disabled
+web:dev: cache bypass, force executing 0dbe46fdf7dbed9a
+@repo/api:dev: cache bypass, force executing c45dceab35643036
+web:dev: 
+web:dev: > web@0.1.0 dev C:\Users\chaur\Desktop\Forms\Forms\apps\web
+web:dev: > next dev --port 3000
+web:dev: 
+@repo/api:dev: 
+@repo/api:dev: > @repo/api@1.0.0 dev C:\Users\chaur\Desktop\Forms\Forms\apps\api
+@repo/api:dev: > dotenv -- tsx watch ./src/index.ts
+@repo/api:dev: 
+web:dev: Γû▓ Next.js 16.1.0 (Turbopack)
+web:dev: - Local:         http://localhost:3000
+web:dev: - Network:       http://10.210.34.112:3000
+web:dev: 
+web:dev: Γ£ô Starting...
+web:dev: ΓÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+@repo/api:dev: {"level":"info","message":"http server is running on PORT 8000","timestamp":"2026-05-19T06:44:43.842Z"}
+web:dev: Γ£ô Ready in 5.1s
+web:dev: Γ¿» ERROR: This build is using Turbopack, with a `webpack` config and no `turbopack` config.
+web:dev:    This may be a mistake.
+web:dev: 
+web:dev:    As of Next.js 16 Turbopack is enabled by default and
+web:dev:    custom webpack configurations may need to be migrated to Turbopack.
+web:dev: 
+web:dev:    NOTE: your `webpack` config may have been added by a configuration plugin.
+web:dev: 
+web:dev:    To configure Turbopack, see https://nextjs.org/docs/app/api-reference/next-config-js/turbopack
+web:dev: 
+web:dev:    TIP: Many applications work fine under Turbopack with no configuration,
+web:dev:    if that is the case for you, you can silence this error by passing the
+web:dev:    `--turbopack` or `--webpack` flag explicitly or simply setting an 
+web:dev:    empty turbopack config in your Next config file (e.g. `turbopack: {}`).
+web:dev: [?25h
+web:dev: ΓÇëELIFECYCLEΓÇë Command failed with exit code 1.
+web:dev: ERROR: command finished with error: command (C:\Users\chaur\Desktop\Forms\Forms\apps\web) C:\Users\chaur\AppData\Roaming\npm\pnpm.cmd run dev exited (1)
+web#dev: command (C:\Users\chaur\Desktop\Forms\Forms\apps\web) C:\Users\chaur\AppData\Roaming\npm\pnpm.cmd run dev exited (1)
+
+ Tasks:    0 successful, 2 total
+Cached:    0 cached, 2 total
+  Time:    8.756s 
+Failed:    web#dev
+
+ ERROR  run failed: command  exited (1)
